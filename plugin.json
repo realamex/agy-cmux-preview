@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agy-cmux-preview",
+  "description": "Preview Mermaid diagrams and conversation images from Antigravity CLI in the cmux Markdown viewer.",
+  "version": "0.1.0",
+  "author": "realamex",
+  "repository": "https://github.com/realamex/agy-cmux-preview",
+  "homepage": "https://github.com/realamex/agy-cmux-preview",
+  "license": "MIT"
+}

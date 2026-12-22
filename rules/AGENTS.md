@@ -1,0 +1,5 @@
+- Mermaid 图表宽度最大不超过 200 字符（尽量精简节点文案，必要时改用纵向布局 `TD` 避免横向过宽）。
+- 每个 Mermaid 代码块的闭合围栏下一行写 `[查看图 N](file:///<会话产物目录绝对路径去掉开头斜杠>/mermaid/diagrams.md)`；路径取自系统提示的 `<appDataDir>/brain/<conversation-id>`，不得带 `localhost`、查询参数或片段。
+- `N` 用本会话内的图序号：从 1 开始，接续前几轮已输出的 Mermaid 图数；每张图加 1，不在新回复中重置。所有链接指向 Stop Hook 自动更新的同一个文件。
+- 本轮用户发图时在回复首行、助手回复展示或链接本地图片时在旁边或末尾附 `[查看图 N](file:///<会话产物目录绝对路径去掉开头斜杠>/images/gallery.md)`；路径取自系统提示的 `<appDataDir>/brain/<conversation-id>`，不得带 `localhost`、查询参数或片段。
+- 图片 `N` 与画廊 `gallery.md` 对应，按本会话表面对话层出现顺序从 1 递增（含用户发图与助手回复本地图片，多张顺延并列），不跨轮重置。

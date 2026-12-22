@@ -1,0 +1,27 @@
+{
+  "mermaid-preview": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./skills/mermaid-preview/scripts/extract_mermaid.py",
+        "timeout": 2
+      }
+    ]
+  },
+  "image-preview": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./skills/image-preview/scripts/sync_images.py PreInvocation",
+        "timeout": 2
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./skills/image-preview/scripts/sync_images.py Stop",
+        "timeout": 2
+      }
+    ]
+  }
+}
